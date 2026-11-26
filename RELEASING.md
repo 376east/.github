@@ -13,5 +13,5 @@ If publication fails, preserve the tag and review the failing job or incomplete 
 
 - [Prismestra](https://github.com/376east/prismestra/blob/master/docs/releasing.md) runs its Windows Setup checks and provides matching source for bundled components.
 - [Burrow](https://github.com/376east/burrow/blob/master/docs/en/releasing.md) checks packages for Windows, macOS, and Linux.
-- [Kupleno](https://github.com/376east/kupleno/blob/master/README.md) checks the extension package in Chromium and publishes its Russian release notes.
-- [FaceFlow](https://github.com/376east/faceflow/blob/master/INSTALL.md) checks Windows installation and startup.
+- [Kupleno](https://github.com/376east/kupleno/blob/master/RELEASE.md) checks the extension package in Chromium and publishes its Russian release notes.
+- [FaceFlow](https://github.com/376east/faceflow/blob/master/docs/RELEASING.md) checks Windows installation and startup.
