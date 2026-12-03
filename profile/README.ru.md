@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/studio-header-ru.png" width="860" alt="37.6 East. Независимая студия разработки." />
+  <img src="assets/studio-header-framed-ru.png" width="860" alt="37.6 East. Независимая студия разработки." />
 </picture>
 
 Независимый софт из Москвы.

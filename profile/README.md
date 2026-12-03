@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/studio-header.png" width="860" alt="37.6 East. Independent software studio." />
+  <img src="assets/studio-header-framed.png" width="860" alt="37.6 East. Independent software studio." />
 </picture>
 
 Independent software from Moscow.
