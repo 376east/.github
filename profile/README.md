@@ -2,7 +2,7 @@
   <img src="assets/studio-header.png" width="860" alt="37.6 East. Independent software studio." />
 </picture>
 
-37.6 East is based in Moscow.
+Independent software from Moscow.
 
 ## Projects
 
