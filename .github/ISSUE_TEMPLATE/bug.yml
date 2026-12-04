@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a problem with a released application or extension.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only details you are comfortable posting publicly. Leave out personal photos, receipts, credentials, and private links.
+        For a vulnerability, use **Security → Report a vulnerability** in this repository.
+  - type: input
+    id: version-and-platform
+    attributes:
+      label: Version and platform
+      description: Include the app or extension version and your OS or browser.
+      placeholder: 0.1.0, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How to reproduce
+      description: Start with the shortest steps that show the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Say what you expected and what happened. Include the exact error text if available.
+    validations:
+      required: true
